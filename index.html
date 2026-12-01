@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FoodieHub</title>
+</head>
+<body>
+    <h1>Welcome to FoodieHub 🍔</h1>
+    <h2>Order Your Favourite Food</h2>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodieHub - Food Delivery</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <h1>🍔 FoodieHub</h1>
+        <div>
+            <a href="/">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <button class="login-btn">Login</button>
+    </nav>
+
+    <section class="hero">
+        <div>
+            <h1>Delicious Food,<br>Delivered To You!</h1>
+            <p>Order your favourite food anytime, anywhere.</p>
+            <a href="#menu" class="order-btn">Explore Menu</a>
+        </div>
+    </section>
+
+    <section id="menu" class="menu">
+        <h2>Popular Dishes 🍕</h2>
+
+        <div class="food-container">
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500">
+                <h3>Pizza</h3>
+                <p>₹250</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500">
+                <h3>Burger</h3>
+                <p>₹120</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1555126634-323283e090fa?w=500">
+                <h3>Noodles</h3>
+                <p>₹150</p>
+                <button>Add to Cart</button>
+            </div>
+
+        </div>
+    </section>
+
+    <footer id="contact">
+        <h2>FoodieHub 🍔</h2>
+        <p>Good Food, Good Mood!</p>
+        <p>© 2026 FoodieHub. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
